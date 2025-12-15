@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+  <version>2</version>
+  <attributes/>
+  <visualElements>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="580" y="60"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>N</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>4</int>
+        </entry>
+      </elementAttributes>
+      <pos x="580" y="-60"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>new</string>
+        </entry>
+      </elementAttributes>
+      <pos x="580" y="0"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Clock</elementName>
+      <elementAttributes>
+        <entry>
+          <string>runRealTime</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="580" y="120"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>num3</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>8</int>
+        </entry>
+      </elementAttributes>
+      <pos x="800" y="-60"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>num5</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>8</int>
+        </entry>
+      </elementAttributes>
+      <pos x="800" y="0"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>busy</string>
+        </entry>
+      </elementAttributes>
+      <pos x="800" y="60"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>T01</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString> N new reset clock num3 num5 busy
+ 0 0   1     0     x    x    x
+ 0 0   1     1     x    x    x
+14 1   0     0     0    0    x
+14 1   0     1     0    0    1
+ 0 0   0     0     x    x    1
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     0    0    0
+ 0 0   0     1     0    0    0
+15 1   0     0     0    0    x
+15 1   0     1     0    0    1
+ 0 0   0     0     x    x    1
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     x    x    x
+ 0 0   0     1     x    x    x
+ 0 0   0     0     1    1    0
+ 0 0   0     1     1    1    0
+</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="-180"/>
+    </visualElement>
+  </visualElements>
+  <wires/>
+  <measurementOrdering/>
+</circuit>

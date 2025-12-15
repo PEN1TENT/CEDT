@@ -1,0 +1,4 @@
+espresso in.pla
+espresso in.pla > out.pla
+espresso -o eqntott in.pla
+espresso -epos in.pla / espresso -epos -o eqntott in.pla
