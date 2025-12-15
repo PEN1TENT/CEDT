@@ -1,0 +1,21 @@
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.flv
+*.wmv
+*.webm
+*.m4v
+*.3gp
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
