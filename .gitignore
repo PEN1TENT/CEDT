@@ -19,3 +19,7 @@ node_modules/
 
 # OS files
 .DS_Store
+
+# IDE and editor files
+.vscode/
+.cph/
